@@ -1,0 +1,4 @@
+interface:
+  display_name: "Convert Everything"
+  short_description: "Extract, translate, and reformat uploaded files"
+  default_prompt: "Use $convert-everything to extract a document, translate it if needed, and export it as HTML, Markdown, PDF, or PNG."
